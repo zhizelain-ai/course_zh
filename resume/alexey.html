@@ -4,10 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Резюме: Алексей Иванов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <nav>
+    <nav class="back">
         <a href="index.html">← На главную</a>
     </nav>
     <hr>
@@ -20,7 +24,7 @@
     </header>
     <hr>
 
-    <nav>
+    <nav class="toc">
         <h2>Содержание</h2>
         <ol>
             <li><a href="#about">О себе</a></li>
@@ -33,6 +37,7 @@
             <li><a href="#languages">Знание языков</a></li>
             <li><a href="#hobby">Хобби и интересы</a></li>
             <li><a href="#contacts">Контакты</a></li>
+            <li><a href="#contact-form">Написать сообщение</a></li>
         </ol>
     </nav>
     <hr>
@@ -44,7 +49,7 @@
             <p>Я пришёл в разработку из любопытства. На первом курсе университета сделал для друзей маленький сайт-визитку, и мне так понравилось, что я начал учиться по вечерам. С тех пор я каждый день пишу код хотя бы час и стараюсь узнавать что-то новое.</p>
             <p>Я аккуратно работаю с кодом, внимательно читаю задание и не боюсь задавать вопросы, если что-то непонятно. Умею <strong>работать самостоятельно</strong> и <strong>в команде</strong>, спокойно принимаю замечания и исправляю ошибки.</p>
             <p>Моя цель на ближайшие два года: стать уверенным middle-разработчиком, хорошо освоить JavaScript и один из современных фреймворков, а также научиться делать сайты, которые одинаково удобны на компьютере и на телефоне.</p>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -80,7 +85,7 @@
                     <td>Возможен</td>
                 </tr>
             </table>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -116,7 +121,7 @@
                 <li>Умение быстро учиться</li>
                 <li>Доброжелательность и умение слушать</li>
             </ul>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -161,7 +166,7 @@
                 <li>изучал рабочие процессы команды и учился писать чистый код.</li>
             </ul>
             <p><strong>Результат:</strong> за полгода научился самостоятельно сдавать простые страницы без правок.</p>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -192,7 +197,7 @@
                 <li>Курс «Git и GitHub», 2023 год</li>
                 <li>Курс «Front-end разработка», Smart Castle, 2026 год (обучение продолжается)</li>
             </ol>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -204,7 +209,7 @@
                 <li><strong>Список дел</strong> — маленькое приложение на JavaScript, где можно добавлять и удалять задачи.</li>
                 <li><strong>Страница «Мои резюме»</strong> — учебный проект из нескольких связанных страниц.</li>
             </ol>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -215,7 +220,7 @@
                 <li>Получил благодарность от руководителя за быстрое исправление ошибок на сайте клиента (2024).</li>
                 <li>Прошёл более 100 учебных заданий по вёрстке.</li>
             </ul>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -235,7 +240,7 @@
                     <td>Средний (B1): читаю документацию, общаюсь письменно</td>
                 </tr>
             </table>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
@@ -247,19 +252,51 @@
                 <li>Книги по технологиям и научно-популярные книги.</li>
                 <li>Фотография — снимаю город и архитектуру.</li>
             </ol>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
         <hr>
 
         <section id="contacts">
             <h2>Контакты</h2>
             <ul>
-                <li>📞 Телефон: <span>+7 900 000-00-00</span></li>
-                <li>✉️ Email: <a href="mailto:alexey@example.com">alexey@example.com</a></li>
+                <li>📞 Телефон: <a href="tel:+79000000000" class="contact-link link-font">+7 900 000-00-00</a></li>
+                <li>✉️ Email: <a href="mailto:alexey@example.com" class="contact-link link-font">alexey@example.com</a></li>
                 <li>💻 GitHub: <a href="https://github.com" target="_blank">github.com</a></li>
-                <li>✈️ Telegram: <span>@alexey_ivanov</span></li>
+                <li>✈️ Telegram: <a href="https://t.me/alexey_ivanov" target="_blank" class="contact-link link-font">@alexey_ivanov</a></li>
             </ul>
-            <p><a href="#top">↑ Наверх</a></p>
+            <p><em>Резюме вымышленное и сделано в учебных целях.</em></p>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
+        </section>
+        <hr>
+
+        <section id="contact-form">
+            <h2>Связаться</h2>
+            <p>Напишите сообщение, и Алексею ответит вам на почту.</p>
+            <form action="mailto:alexey@example.com" method="post" enctype="text/plain">
+                <p>
+                    <label for="user-name">Ваше имя:</label><br>
+                    <input type="text" id="user-name" name="name" placeholder="Например, Мария" required>
+                </p>
+                <p>
+                    <label for="user-email">Ваш email:</label><br>
+                    <input type="email" id="user-email" name="email" placeholder="maria@example.com" required>
+                </p>
+                <p>
+                    <label for="user-topic">Тема сообщения:</label><br>
+                    <select id="user-topic" name="topic">
+                        <option>Предложение о работе</option>
+                        <option>Вопрос по резюме</option>
+                        <option>Сотрудничество</option>
+                        <option>Другое</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="user-message">Сообщение:</label><br>
+                    <textarea id="user-message" name="message" rows="5" cols="40" placeholder="Напишите ваше сообщение" required></textarea>
+                </p>
+                <button type="submit">Отправить</button>
+            </form>
+            <p class="up"><a href="#top">↑ Наверх</a></p>
         </section>
     </main>
 

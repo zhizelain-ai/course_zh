@@ -1,0 +1,291 @@
+/* ===== Общие стили для всех страниц ===== */
+
+/* Всё, что внутри body: фон, цвет текста, шрифт */
+body {
+    background-color: #eef2f7;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    width: 760px;          /* ширина страницы в пикселях */
+    margin: 0 auto;        /* auto по бокам = страница по центру */
+    padding: 20px;
+}
+
+/* Заголовки */
+h1 {
+    font-size: 34px;
+    margin: 10px 0 0;
+}
+
+h2 {
+    color: #1d4ed8;
+    border-bottom: 3px solid #93c5fd;
+    padding-bottom: 6px;
+    margin-top: 0;
+}
+
+h3 {
+    color: #4338ca;
+}
+
+/* Ссылки */
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;   /* при наведении появляется подчёркивание */
+}
+
+/* Линии между разделами */
+hr {
+    border: none;
+    border-top: 2px solid #cbd5e1;
+    margin: 20px 0;
+}
+
+/* Картинки — круглые, с рамкой */
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;          /* обрезает фото по краям, не растягивая */
+    border-radius: 50%;
+    border: 4px solid #93c5fd;
+}
+
+/* Списки */
+li {
+    margin-bottom: 4px;
+}
+
+/* ===== Главная страница ===== */
+
+.cards {
+    display: flex;               /* карточки в ряд */
+    justify-content: center;
+    gap: 24px;                   /* расстояние между карточками */
+    flex-wrap: wrap;             /* на телефоне переносятся вниз */
+}
+
+.card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 24px;
+    width: 240px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.35);   /* тень сильнее при наведении */
+}
+
+.card h2 {
+    border-bottom: none;
+    font-size: 22px;
+    margin: 12px 0 4px;
+}
+
+.card p {
+    margin: 0;
+    color: #6b7280;
+}
+
+/* Шапка и подвал главной */
+body > header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+footer {
+    text-align: center;
+    color: #6b7280;
+    margin-top: 30px;
+}
+
+/* ===== Страницы резюме ===== */
+
+/* Кнопка «← На главную» */
+.back a {
+    display: inline-block;
+    background-color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 2px solid #93c5fd;
+}
+
+/* Шапка резюме: фото, имя, профессия */
+#top {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 16px;
+}
+
+#top img {
+    border-color: white;
+}
+
+/* Содержание */
+.toc {
+    background-color: white;
+    border: 2px dashed #93c5fd;
+    border-radius: 12px;
+    padding: 10px 24px;
+}
+
+/* Каждый раздел — белая карточка */
+section {
+    background-color: white;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    border: 2px solid #dbeafe;
+}
+
+/* ===== Таблицы ===== */
+
+table {
+    border-collapse: collapse;    /* рамки ячеек сливаются в одну линию */
+    width: 700px;
+}
+
+th {
+    background-color: #dbeafe;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #93c5fd;
+    padding: 8px 10px;
+}
+
+/* ===== Форма связи ===== */
+
+form {
+    background-color: #f1f5f9;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 400px;
+    padding: 8px;
+    margin-top: 4px;
+    border: 2px solid #93c5fd;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2563eb;        /* подсветка поля, когда в него кликнули */
+    outline: none;
+}
+
+/* Кнопка и её состояния */
+button {
+    background-color: rgba(37, 99, 235, 0.9);
+    color: white;
+    border: 1px solid #1d4ed8;
+    border-radius: 8px;
+    margin-top: 10px;          /* внешний отступ сверху */
+    padding: 10px 24px;        /* внутренние отступы: вверх-низ и лево-право */
+    font-size: 16px;
+    opacity: 0.9;              /* прозрачность */
+}
+
+button:hover {                 /* при наведении мыши */
+    background-color: #1e3a8a;
+    cursor: pointer;           /* курсор-«рука» */
+    opacity: 1;
+    text-transform: uppercase; /* ВСЕ ЗАГЛАВНЫЕ */
+}
+
+button:active {                /* в момент нажатия */
+    background-color: #172554;
+    letter-spacing: 1px;       /* интервал между буквами */
+    font-weight: 700;          /* жирность */
+}
+
+/* ===== Новое с лекции ===== */
+
+/* Группа селекторов через запятую: одни и те же стили для нескольких тегов */
+header,
+footer,
+section,
+.toc {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Селектор потомков: только ссылки внутри содержания */
+.toc a {
+    font-size: 17px;
+    font-family: "Pacifico", cursive;   /* шрифт из Google Fonts; cursive — запасной */
+}
+
+.toc a:hover {
+    color: #7c3aed;
+    text-decoration: none;
+}
+
+/* Ссылки в контактах: только внутри раздела с id="contacts" */
+#contacts a {
+    color: #059669;
+    font-weight: 700;
+}
+
+#contacts a:hover {
+    color: #047857;
+    text-decoration: underline;
+}
+
+/* Список контактов: расстояние между строками */
+#contacts li {
+    line-height: 1.8;          /* высота строки */
+}
+
+/* Класс .up — ссылка «Наверх» справа */
+.up {
+    text-align: right;
+    margin-bottom: 0;
+}
+
+.up a {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.up a:hover {
+    color: #dc2626;
+}
+
+/* Подсветка полей формы в момент ввода */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+/* Два класса на одном элементе: class="contact-link link-font" */
+.contact-link {
+    color: #059669;
+    font-weight: 700;
+}
+
+.link-font {
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.contact-link:hover {
+    color: #047857;
+    text-decoration: underline;
+}
