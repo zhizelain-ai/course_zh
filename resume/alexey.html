@@ -2,308 +2,393 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Резюме: Алексей Иванов</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <!-- 1. Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <!-- 2. Свои стили — после Bootstrap, чтобы они перебивали -->
+    <link rel="stylesheet" href="css/alexey.css">
 </head>
-<body>
+<body class="bg-light">
 
-    <nav class="back">
-        <a href="index.html">← На главную</a>
+    <!-- ===== Навигация ===== -->
+    <nav class="navbar navbar-expand-lg bg-dark sticky-top" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">← На главную</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">О себе</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Навыки</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#work">Опыт</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Образование</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Проекты</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact-form">Написать</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
-    <hr>
 
-    <header id="top">
-        <img src="images/alexey.jpg" alt="Фото Алексея Иванова" width="200">
-        <h1>Алексей Иванов</h1>
-        <p><em>Frontend-разработчик</em></p>
-        <p>Москва, Россия · <strong>Готов к работе:</strong> полный день или удалённо</p>
+    <!-- ===== Шапка резюме ===== -->
+    <header id="top" class="bg-primary text-white py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-md-4 text-center">
+                    <img src="images/alexey.jpg" alt="Фото Алексея Иванова" class="avatar rounded-circle border border-4 border-white shadow">
+                </div>
+                <div class="col-12 col-md-8 text-center text-md-start">
+                    <h1 class="display-5 fw-bold">Алексей Иванов</h1>
+                    <p class="lead">Frontend-разработчик · Москва, Россия</p>
+                    <p>
+                        <span class="badge text-bg-light">HTML</span>
+                        <span class="badge text-bg-light">CSS</span>
+                        <span class="badge text-bg-light">JavaScript</span>
+                        <span class="badge text-bg-light">Git</span>
+                        <span class="badge text-bg-light">Figma</span>
+                    </p>
+                    <p class="mb-0"><strong>Готов к работе:</strong> полный день или удалённо</p>
+                </div>
+            </div>
+        </div>
     </header>
-    <hr>
 
-    <nav class="toc">
-        <h2>Содержание</h2>
-        <ol>
-            <li><a href="#about">О себе</a></li>
-            <li><a href="#info">Личные данные</a></li>
-            <li><a href="#skills">Профессиональные навыки</a></li>
-            <li><a href="#work">Опыт работы</a></li>
-            <li><a href="#education">Образование</a></li>
-            <li><a href="#projects">Проекты</a></li>
-            <li><a href="#awards">Достижения</a></li>
-            <li><a href="#languages">Знание языков</a></li>
-            <li><a href="#hobby">Хобби и интересы</a></li>
-            <li><a href="#contacts">Контакты</a></li>
-            <li><a href="#contact-form">Написать сообщение</a></li>
-        </ol>
-    </nav>
-    <hr>
+    <main class="container my-5">
 
-    <main>
-        <section id="about">
-            <h2>О себе</h2>
-            <p>Меня зовут Алексей, мне 24 года, я живу в Москве. Я <strong>frontend-разработчик</strong>: превращаю макеты дизайнеров в работающие страницы сайтов. Мне нравится видеть, как несколько строк кода превращаются в удобную и красивую страницу, которой пользуются люди.</p>
-            <p>Я пришёл в разработку из любопытства. На первом курсе университета сделал для друзей маленький сайт-визитку, и мне так понравилось, что я начал учиться по вечерам. С тех пор я каждый день пишу код хотя бы час и стараюсь узнавать что-то новое.</p>
-            <p>Я аккуратно работаю с кодом, внимательно читаю задание и не боюсь задавать вопросы, если что-то непонятно. Умею <strong>работать самостоятельно</strong> и <strong>в команде</strong>, спокойно принимаю замечания и исправляю ошибки.</p>
-            <p>Моя цель на ближайшие два года: стать уверенным middle-разработчиком, хорошо освоить JavaScript и один из современных фреймворков, а также научиться делать сайты, которые одинаково удобны на компьютере и на телефоне.</p>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== О себе + Личные данные ===== -->
+        <section id="about" class="mb-5">
+            <div class="row g-4">
+                <div class="col-12 col-lg-8">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h2 class="card-title h4">О себе</h2>
+                            <p>Меня зовут Алексей, мне 24 года, я живу в Москве. Я <strong>frontend-разработчик</strong>: превращаю макеты дизайнеров в работающие страницы сайтов. Мне нравится видеть, как несколько строк кода превращаются в удобную и красивую страницу, которой пользуются люди.</p>
+                            <p>Я пришёл в разработку из любопытства. На первом курсе университета сделал для друзей маленький сайт-визитку, и мне так понравилось, что я начал учиться по вечерам. С тех пор я каждый день пишу код хотя бы час и стараюсь узнавать что-то новое.</p>
+                            <p>Я аккуратно работаю с кодом, внимательно читаю задание и не боюсь задавать вопросы, если что-то непонятно. Умею <strong>работать самостоятельно</strong> и <strong>в команде</strong>, спокойно принимаю замечания и исправляю ошибки.</p>
+                            <p class="mb-0">Моя цель на ближайшие два года: стать уверенным middle-разработчиком, хорошо освоить JavaScript и один из современных фреймворков, а также научиться делать сайты, которые одинаково удобны на компьютере и на телефоне.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-header fw-bold">Личные данные</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><strong>Возраст:</strong> 24 года</li>
+                            <li class="list-group-item"><strong>Город:</strong> Москва</li>
+                            <li class="list-group-item"><strong>Семейное положение:</strong> не женат</li>
+                            <li class="list-group-item"><strong>Должность:</strong> Frontend-разработчик</li>
+                            <li class="list-group-item"><strong>Формат работы:</strong> офис, удалённо или гибрид</li>
+                            <li class="list-group-item"><strong>Переезд:</strong> возможен</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="info">
-            <h2>Личные данные</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Параметр</th>
-                    <th>Значение</th>
-                </tr>
-                <tr>
-                    <td>Возраст</td>
-                    <td>24 года</td>
-                </tr>
-                <tr>
-                    <td>Город</td>
-                    <td>Москва</td>
-                </tr>
-                <tr>
-                    <td>Семейное положение</td>
-                    <td>Не женат</td>
-                </tr>
-                <tr>
-                    <td>Желаемая должность</td>
-                    <td>Frontend-разработчик</td>
-                </tr>
-                <tr>
-                    <td>Формат работы</td>
-                    <td>Офис, удалённо или гибрид</td>
-                </tr>
-                <tr>
-                    <td>Переезд</td>
-                    <td>Возможен</td>
-                </tr>
-            </table>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Навыки: 4 карточки ===== -->
+        <section id="skills" class="mb-5">
+            <h2 class="h3 mb-4">Профессиональные навыки</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-header bg-primary text-white">Вёрстка</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">HTML5: заголовки, списки, таблицы, формы, ссылки</li>
+                            <li class="list-group-item">Семантические теги: header, nav, main, section, footer</li>
+                            <li class="list-group-item">CSS: цвета, шрифты, отступы, Bootstrap</li>
+                            <li class="list-group-item">Вёрстка по макету из Figma</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-header bg-primary text-white">Программирование</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">JavaScript: переменные, условия, циклы, функции, DOM</li>
+                            <li class="list-group-item">Git и GitHub: коммиты, ветки</li>
+                            <li class="list-group-item">Отладка кода в браузере (DevTools)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-header bg-primary text-white">Инструменты</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">VS Code, Live Server, Prettier</li>
+                            <li class="list-group-item">Google Chrome и его инструменты разработчика</li>
+                            <li class="list-group-item">Figma (просмотр макетов и выгрузка картинок)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-header bg-primary text-white">Личные качества</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Внимательность к деталям</li>
+                            <li class="list-group-item">Ответственность и пунктуальность</li>
+                            <li class="list-group-item">Умение быстро учиться</li>
+                            <li class="list-group-item">Доброжелательность и умение слушать</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="skills">
-            <h2>Профессиональные навыки</h2>
+        <!-- ===== Опыт работы ===== -->
+        <section id="work" class="mb-5">
+            <h2 class="h3 mb-4">Опыт работы</h2>
 
-            <h3>Вёрстка</h3>
-            <ul>
-                <li>HTML5: заголовки, абзацы, списки, таблицы, формы, картинки, ссылки</li>
-                <li>Семантические теги: header, nav, main, section, footer</li>
-                <li>CSS: цвета, шрифты, отступы, flexbox, адаптивная вёрстка</li>
-                <li>Вёрстка по макету из Figma</li>
-            </ul>
+            <div class="table-responsive mb-4">
+                <table class="table table-bordered table-striped align-middle">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Годы</th>
+                            <th>Компания</th>
+                            <th>Должность</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2024 – настоящее время</td>
+                            <td>ООО «Вымысел»</td>
+                            <td>Junior frontend-разработчик</td>
+                        </tr>
+                        <tr>
+                            <td>2023 – 2024</td>
+                            <td>ООО «Придумка»</td>
+                            <td>Стажёр веб-разработчик</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
-            <h3>Программирование</h3>
-            <ul>
-                <li>JavaScript: переменные, условия, циклы, функции, работа с DOM</li>
-                <li>Git и GitHub: коммиты, ветки, pull request</li>
-                <li>Отладка кода в браузере (DevTools)</li>
-            </ul>
-
-            <h3>Инструменты</h3>
-            <ul>
-                <li>VS Code, расширения Live Server и Prettier</li>
-                <li>Google Chrome и его инструменты разработчика</li>
-                <li>Figma (просмотр макетов и выгрузка картинок)</li>
-            </ul>
-
-            <h3>Личные качества</h3>
-            <ul>
-                <li>Внимательность к деталям</li>
-                <li>Ответственность и пунктуальность</li>
-                <li>Умение быстро учиться</li>
-                <li>Доброжелательность и умение слушать</li>
-            </ul>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+            <div class="row g-4">
+                <div class="col-12 col-lg-6">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">ООО «Вымысел» <span class="badge text-bg-primary">сейчас</span></h3>
+                            <p class="card-subtitle text-muted mb-3">Junior frontend-разработчик. Компания делает сайты и интернет-магазины для малого бизнеса.</p>
+                            <p class="mb-1">Мои обязанности:</p>
+                            <ul>
+                                <li>верстаю страницы сайтов по готовым макетам;</li>
+                                <li>исправляю ошибки, которые находят тестировщики;</li>
+                                <li>обновляю тексты и картинки на действующих сайтах;</li>
+                                <li>проверяю, как страницы выглядят на телефоне и компьютере;</li>
+                                <li>участвую в ежедневных встречах команды.</li>
+                            </ul>
+                            <p class="mb-0"><strong>Результат:</strong> за год сверстал более 30 страниц и сократил число ошибок в вёрстке примерно вдвое.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">ООО «Придумка»</h3>
+                            <p class="card-subtitle text-muted mb-3">Стажёр веб-разработчик. Небольшая студия, которая создаёт рекламные лендинги.</p>
+                            <p class="mb-1">Мои обязанности:</p>
+                            <ul>
+                                <li>помогал верстать лендинги под руководством наставника;</li>
+                                <li>наполнял сайты текстами и фотографиями;</li>
+                                <li>изучал рабочие процессы команды и учился писать чистый код.</li>
+                            </ul>
+                            <p class="mb-0"><strong>Результат:</strong> за полгода научился самостоятельно сдавать простые страницы без правок.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="work">
-            <h2>Опыт работы</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Годы</th>
-                    <th>Компания</th>
-                    <th>Должность</th>
-                </tr>
-                <tr>
-                    <td>2024 – настоящее время</td>
-                    <td>ООО «Вымысел»</td>
-                    <td>Junior frontend-разработчик</td>
-                </tr>
-                <tr>
-                    <td>2023 – 2024</td>
-                    <td>ООО «Придумка»</td>
-                    <td>Стажёр веб-разработчик</td>
-                </tr>
-            </table>
-
-            <h3>ООО «Вымысел» — Junior frontend-разработчик</h3>
-            <p><em>Компания делает сайты и интернет-магазины для малого бизнеса.</em></p>
-            <p>Мои обязанности:</p>
-            <ul>
-                <li>верстаю страницы сайтов по готовым макетам;</li>
-                <li>исправляю ошибки, которые находят тестировщики;</li>
-                <li>обновляю тексты и картинки на действующих сайтах;</li>
-                <li>проверяю, как страницы выглядят на телефоне и компьютере;</li>
-                <li>участвую в ежедневных встречах команды.</li>
-            </ul>
-            <p><strong>Результат:</strong> за год сверстал более 30 страниц и сократил число ошибок в вёрстке примерно вдвое.</p>
-
-            <h3>ООО «Придумка» — Стажёр веб-разработчик</h3>
-            <p><em>Небольшая студия, которая создаёт рекламные лендинги.</em></p>
-            <p>Мои обязанности:</p>
-            <ul>
-                <li>помогал верстать лендинги под руководством наставника;</li>
-                <li>наполнял сайты текстами и фотографиями;</li>
-                <li>изучал рабочие процессы команды и учился писать чистый код.</li>
-            </ul>
-            <p><strong>Результат:</strong> за полгода научился самостоятельно сдавать простые страницы без правок.</p>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Образование ===== -->
+        <section id="education" class="mb-5">
+            <h2 class="h3 mb-4">Образование</h2>
+            <div class="row g-4">
+                <div class="col-12 col-lg-7">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-striped align-middle">
+                            <thead class="table-primary">
+                                <tr>
+                                    <th>Годы</th>
+                                    <th>Учебное заведение</th>
+                                    <th>Специальность</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>2019 – 2023</td>
+                                    <td>Вымышленный университет</td>
+                                    <td>Информационные технологии (бакалавр)</td>
+                                </tr>
+                                <tr>
+                                    <td>2017 – 2019</td>
+                                    <td>Лицей № 15, Москва</td>
+                                    <td>Физико-математический класс</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-5">
+                    <div class="card">
+                        <div class="card-header fw-bold">Дополнительное образование</div>
+                        <ol class="list-group list-group-numbered list-group-flush">
+                            <li class="list-group-item">Курс «Основы HTML и CSS», 2022</li>
+                            <li class="list-group-item">Курс «JavaScript для начинающих», 2023</li>
+                            <li class="list-group-item">Курс «Git и GitHub», 2023</li>
+                            <li class="list-group-item">Курс «Front-end разработка», Smart Castle, 2026 <span class="badge text-bg-primary">идёт сейчас</span></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="education">
-            <h2>Образование</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Годы</th>
-                    <th>Учебное заведение</th>
-                    <th>Специальность</th>
-                </tr>
-                <tr>
-                    <td>2019 – 2023</td>
-                    <td>Вымышленный университет</td>
-                    <td>Информационные технологии (бакалавр)</td>
-                </tr>
-                <tr>
-                    <td>2017 – 2019</td>
-                    <td>Лицей № 15, Москва</td>
-                    <td>Физико-математический класс</td>
-                </tr>
-            </table>
-
-            <h3>Дополнительное образование</h3>
-            <ol>
-                <li>Курс «Основы HTML и CSS», 2022 год</li>
-                <li>Курс «JavaScript для начинающих», 2023 год</li>
-                <li>Курс «Git и GitHub», 2023 год</li>
-                <li>Курс «Front-end разработка», Smart Castle, 2026 год (обучение продолжается)</li>
-            </ol>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Проекты ===== -->
+        <section id="projects" class="mb-5">
+            <h2 class="h3 mb-4">Проекты</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Сайт-визитка</h3>
+                            <p class="card-text">Первая страница о себе: фото, текст, ссылки на соцсети.</p>
+                            <span class="badge text-bg-primary">HTML</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Лендинг кофейни</h3>
+                            <p class="card-text">Одностраничный сайт с меню, адресом и фотографиями.</p>
+                            <span class="badge text-bg-primary">HTML</span>
+                            <span class="badge text-bg-primary">CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Список дел</h3>
+                            <p class="card-text">Маленькое приложение на JavaScript, где можно добавлять и удалять задачи.</p>
+                            <span class="badge text-bg-primary">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Страница «Мои резюме»</h3>
+                            <p class="card-text">Учебный проект из нескольких связанных страниц.</p>
+                            <span class="badge text-bg-primary">HTML</span>
+                            <span class="badge text-bg-primary">CSS</span>
+                            <span class="badge text-bg-primary">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="projects">
-            <h2>Проекты</h2>
-            <ol>
-                <li><strong>Сайт-визитка</strong> — первая страница о себе: фото, текст, ссылки на соцсети.</li>
-                <li><strong>Лендинг кофейни</strong> — одностраничный сайт с меню, адресом и фотографиями.</li>
-                <li><strong>Список дел</strong> — маленькое приложение на JavaScript, где можно добавлять и удалять задачи.</li>
-                <li><strong>Страница «Мои резюме»</strong> — учебный проект из нескольких связанных страниц.</li>
-            </ol>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Достижения, языки, хобби ===== -->
+        <section id="more" class="mb-5">
+            <div class="row g-4">
+                <div class="col-12 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-header fw-bold">Достижения</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Занял 2 место на студенческом хакатоне по созданию сайтов (2022).</li>
+                            <li class="list-group-item">Получил благодарность от руководителя за быстрое исправление ошибок на сайте клиента (2024).</li>
+                            <li class="list-group-item">Прошёл более 100 учебных заданий по вёрстке.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-header fw-bold">Знание языков</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                Русский <span class="badge text-bg-primary">родной</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <span>Английский<br><small class="text-muted">читаю документацию, общаюсь письменно</small></span>
+                                <span class="badge text-bg-primary">B1</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-header fw-bold">Хобби и интересы</div>
+                        <ol class="list-group list-group-numbered list-group-flush">
+                            <li class="list-group-item">Шахматы: играю с детства, участвовал в школьных турнирах</li>
+                            <li class="list-group-item">Велопрогулки по паркам Москвы</li>
+                            <li class="list-group-item">Книги по технологиям</li>
+                            <li class="list-group-item">Фотография: город и архитектура</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="awards">
-            <h2>Достижения</h2>
-            <ul>
-                <li>Занял 2 место на студенческом хакатоне по созданию сайтов (2022).</li>
-                <li>Получил благодарность от руководителя за быстрое исправление ошибок на сайте клиента (2024).</li>
-                <li>Прошёл более 100 учебных заданий по вёрстке.</li>
-            </ul>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
-        </section>
-        <hr>
-
-        <section id="languages">
-            <h2>Знание языков</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Язык</th>
-                    <th>Уровень</th>
-                </tr>
-                <tr>
-                    <td>Русский</td>
-                    <td>Родной</td>
-                </tr>
-                <tr>
-                    <td>Английский</td>
-                    <td>Средний (B1): читаю документацию, общаюсь письменно</td>
-                </tr>
-            </table>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
-        </section>
-        <hr>
-
-        <section id="hobby">
-            <h2>Хобби и интересы</h2>
-            <ol>
-                <li>Шахматы — играю с детства, участвовал в школьных турнирах.</li>
-                <li>Велопрогулки — по выходным езжу по паркам Москвы.</li>
-                <li>Книги по технологиям и научно-популярные книги.</li>
-                <li>Фотография — снимаю город и архитектуру.</li>
-            </ol>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
-        </section>
-        <hr>
-
-        <section id="contacts">
-            <h2>Контакты</h2>
-            <ul>
-                <li>📞 Телефон: <a href="tel:+79000000000" class="contact-link link-font">+7 900 000-00-00</a></li>
-                <li>✉️ Email: <a href="mailto:alexey@example.com" class="contact-link link-font">alexey@example.com</a></li>
-                <li>💻 GitHub: <a href="https://github.com" target="_blank">github.com</a></li>
-                <li>✈️ Telegram: <a href="https://t.me/alexey_ivanov" target="_blank" class="contact-link link-font">@alexey_ivanov</a></li>
-            </ul>
-            <p><em>Резюме вымышленное и сделано в учебных целях.</em></p>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
-        </section>
-        <hr>
-
-        <section id="contact-form">
-            <h2>Связаться</h2>
-            <p>Напишите сообщение, и Алексею ответит вам на почту.</p>
-            <form action="mailto:alexey@example.com" method="post" enctype="text/plain">
-                <p>
-                    <label for="user-name">Ваше имя:</label><br>
-                    <input type="text" id="user-name" name="name" placeholder="Например, Мария" required>
-                </p>
-                <p>
-                    <label for="user-email">Ваш email:</label><br>
-                    <input type="email" id="user-email" name="email" placeholder="maria@example.com" required>
-                </p>
-                <p>
-                    <label for="user-topic">Тема сообщения:</label><br>
-                    <select id="user-topic" name="topic">
-                        <option>Предложение о работе</option>
-                        <option>Вопрос по резюме</option>
-                        <option>Сотрудничество</option>
-                        <option>Другое</option>
-                    </select>
-                </p>
-                <p>
-                    <label for="user-message">Сообщение:</label><br>
-                    <textarea id="user-message" name="message" rows="5" cols="40" placeholder="Напишите ваше сообщение" required></textarea>
-                </p>
-                <button type="submit">Отправить</button>
-            </form>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Контакты + форма ===== -->
+        <section class="mb-5">
+            <div class="row g-4">
+                <div class="col-12 col-lg-5" id="contacts">
+                    <div class="card h-100">
+                        <div class="card-header fw-bold">Контакты</div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">📞 Телефон: <a href="tel:+79000000000">+7 900 000-00-00</a></li>
+                            <li class="list-group-item">✉️ Email: <a href="mailto:alexey@example.com">alexey@example.com</a></li>
+                            <li class="list-group-item">💻 GitHub: <a href="https://github.com" target="_blank">github.com</a></li>
+                            <li class="list-group-item">✈️ Telegram: <a href="https://t.me/alexey_ivanov" target="_blank">@alexey_ivanov</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-7" id="contact-form">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h2 class="card-title h4">Связаться</h2>
+                            <p class="text-muted">Напишите сообщение, и Алексей ответит вам на почту.</p>
+                            <form action="mailto:alexey@example.com" method="post" enctype="text/plain">
+                                <div class="mb-3">
+                                    <label for="user-name" class="form-label">Ваше имя</label>
+                                    <input type="text" class="form-control" id="user-name" name="name" placeholder="Например, Мария" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="user-email" class="form-label">Ваш email</label>
+                                    <input type="email" class="form-control" id="user-email" name="email" placeholder="maria@example.com" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="user-topic" class="form-label">Тема сообщения</label>
+                                    <select class="form-select" id="user-topic" name="topic">
+                                        <option>Предложение о работе</option>
+                                        <option>Вопрос по резюме</option>
+                                        <option>Сотрудничество</option>
+                                        <option>Другое</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="user-message" class="form-label">Сообщение</label>
+                                    <textarea class="form-control" id="user-message" name="message" rows="4" placeholder="Напишите ваше сообщение" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Отправить</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <hr>
-        <a href="index.html">← Вернуться на главную</a>
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <a href="#top" class="btn btn-outline-light btn-sm me-2">↑ Наверх</a>
+            <a href="index.html" class="btn btn-outline-light btn-sm">← На главную</a>
+            <p class="mt-3 mb-0 small">Резюме вымышленное и сделано в учебных целях.</p>
+        </div>
     </footer>
 
+    <!-- JavaScript Bootstrap: нужен для кнопки-бургера -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

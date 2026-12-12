@@ -1,0 +1,36 @@
+/* Свои стили поверх Bootstrap (подключены ПОСЛЕ bootstrap.min.css) */
+
+/* Название в меню */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Фото в шапке: квадрат 200x200, обрезается по краям, не растягивается */
+.avatar {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Карточки приподнимаются тенью при наведении */
+.card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Липкое меню не закрывает заголовок раздела при переходе по ссылке */
+section,
+#contacts,
+#contact-form {
+    scroll-margin-top: 70px;
+}
+
+/* Ссылки в списках контактов */
+.list-group-item a {
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.list-group-item a:hover {
+    text-decoration: underline;
+}
