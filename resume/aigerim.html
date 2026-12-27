@@ -1,314 +1,374 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Резюме: Айгерим Сарсенова</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <!-- Tailwind CSS (подключение через CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
+<body class="bg-slate-100 text-slate-800 font-sans antialiased">
 
-    <nav class="back">
-        <a href="index.html">← На главную</a>
+    <!-- ===== Навигация ===== -->
+    <nav class="sticky top-0 z-10 bg-slate-900 text-white shadow">
+        <div class="mx-auto max-w-6xl px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+            <a href="index.html" class="font-bold tracking-wide hover:text-rose-300">← На главную</a>
+            <ul class="hidden lg:flex gap-5 text-sm text-slate-300">
+                <li><a href="#about" class="hover:text-white">О себе</a></li>
+                <li><a href="#skills" class="hover:text-white">Навыки</a></li>
+                <li><a href="#work" class="hover:text-white">Опыт</a></li>
+                <li><a href="#education" class="hover:text-white">Образование</a></li>
+                <li><a href="#projects" class="hover:text-white">Проекты</a></li>
+                <li><a href="#contacts" class="hover:text-white">Контакты</a></li>
+                <li><a href="#contact-form" class="hover:text-white">Написать</a></li>
+            </ul>
+        </div>
     </nav>
-    <hr>
 
-    <header id="top">
-        <img src="images/aigerim.jpg" alt="Фото Айгерим Сарсеновой" width="200">
-        <h1>Айгерим Сарсенова</h1>
-        <p><em>UX-дизайнер</em></p>
-        <p>Алматы, Казахстан · <strong>Готова к работе:</strong> офис, удалённо или гибрид</p>
+    <!-- ===== Шапка ===== -->
+    <header id="top" class="bg-linear-to-r from-rose-600 to-orange-500 text-white">
+        <div class="mx-auto max-w-6xl px-4 py-10 md:py-14 flex flex-col md:flex-row items-center gap-8">
+            <img src="images/aigerim.jpg" alt="Фото Айгерим Сарсеновой"
+                 class="h-40 w-40 md:h-48 md:w-48 rounded-full object-cover border-4 border-white shadow-lg">
+            <div class="text-center md:text-left">
+                <h1 class="text-3xl md:text-5xl font-bold">Айгерим Сарсенова</h1>
+                <p class="mt-2 text-lg md:text-xl text-rose-100">UX-дизайнер · Алматы, Казахстан</p>
+                <div class="mt-4 flex flex-wrap justify-center md:justify-start gap-2">
+                    <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-rose-700">Figma</span>
+                    <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-rose-700">UX-исследования</span>
+                    <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-rose-700">Прототипы</span>
+                    <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-rose-700">HTML</span>
+                </div>
+                <p class="mt-4"><span class="font-bold">Готова к работе:</span> офис, удалённо или гибрид</p>
+            </div>
+        </div>
     </header>
-    <hr>
 
-    <nav class="toc">
-        <h2>Содержание</h2>
-        <ol>
-            <li><a href="#about">О себе</a></li>
-            <li><a href="#info">Личные данные</a></li>
-            <li><a href="#skills">Профессиональные навыки</a></li>
-            <li><a href="#work">Опыт работы</a></li>
-            <li><a href="#education">Образование</a></li>
-            <li><a href="#projects">Проекты</a></li>
-            <li><a href="#awards">Достижения</a></li>
-            <li><a href="#languages">Знание языков</a></li>
-            <li><a href="#hobby">Хобби и интересы</a></li>
-            <li><a href="#contacts">Контакты</a></li>
-            <li><a href="#contact-form">Написать сообщение</a></li>
-        </ol>
-    </nav>
-    <hr>
+    <main class="mx-auto max-w-6xl px-4 py-10 space-y-12">
 
-    <main>
-        <section id="about">
-            <h2>О себе</h2>
-            <p>Меня зовут Айгерим, мне 26 лет, я живу в Алматы. Я <strong>UX-дизайнер</strong>: придумываю, как должен выглядеть и работать сайт или приложение, чтобы людям было удобно им пользоваться. Для меня хороший дизайн — это когда пользователь не задумывается, куда нажать.</p>
-            <p>Я начала с графического дизайна: рисовала афиши и логотипы. Потом поняла, что мне интереснее думать не только о красоте, но и о том, как человек проходит путь по сайту. Так я пришла в UX и уже три года занимаюсь интерфейсами.</p>
-            <p>Я люблю разговаривать с пользователями, наблюдать, как они пользуются продуктом, и находить места, где они путаются. Умею объяснять свои идеи коллегам и клиентам простым языком, а также хорошо работаю рядом с разработчиками.</p>
-            <p>Недавно я начала изучать <strong>HTML</strong>, чтобы лучше понимать работу разработчиков и самой собирать простые прототипы страниц.</p>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Цифры ===== -->
+        <section class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="rounded-xl bg-white p-5 shadow">
+                <p class="text-3xl font-bold text-rose-600">3+</p>
+                <p class="text-sm text-slate-500">года в UX</p>
+            </div>
+            <div class="rounded-xl bg-white p-5 shadow">
+                <p class="text-3xl font-bold text-rose-600">40+</p>
+                <p class="text-sm text-slate-500">логотипов</p>
+            </div>
+            <div class="rounded-xl bg-white p-5 shadow">
+                <p class="text-3xl font-bold text-rose-600">18%</p>
+                <p class="text-sm text-slate-500">рост заказов</p>
+            </div>
+            <div class="rounded-xl bg-white p-5 shadow">
+                <p class="text-3xl font-bold text-rose-600">3</p>
+                <p class="text-sm text-slate-500">языка</p>
+            </div>
         </section>
-        <hr>
 
-        <section id="info">
-            <h2>Личные данные</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Параметр</th>
-                    <th>Значение</th>
-                </tr>
-                <tr>
-                    <td>Возраст</td>
-                    <td>26 лет</td>
-                </tr>
-                <tr>
-                    <td>Город</td>
-                    <td>Алматы</td>
-                </tr>
-                <tr>
-                    <td>Семейное положение</td>
-                    <td>Не замужем</td>
-                </tr>
-                <tr>
-                    <td>Желаемая должность</td>
-                    <td>UX/UI-дизайнер</td>
-                </tr>
-                <tr>
-                    <td>Формат работы</td>
-                    <td>Офис, удалённо или гибрид</td>
-                </tr>
-                <tr>
-                    <td>Переезд</td>
-                    <td>Рассматриваю</td>
-                </tr>
-            </table>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== О себе + Личные данные ===== -->
+        <section id="about" class="scroll-mt-20 grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="lg:col-span-2 rounded-xl bg-white p-6 shadow">
+                <h2 class="text-2xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-4">О себе</h2>
+                <div class="space-y-3 leading-relaxed">
+                    <p>Меня зовут Айгерим, мне 26 лет, я живу в Алматы. Я <strong>UX-дизайнер</strong>: придумываю, как должен выглядеть и работать сайт или приложение, чтобы людям было удобно им пользоваться. Для меня хороший дизайн — это когда пользователь не задумывается, куда нажать.</p>
+                    <p>Я начала с графического дизайна: рисовала афиши и логотипы. Потом поняла, что мне интереснее думать не только о красоте, но и о том, как человек проходит путь по сайту. Так я пришла в UX и уже три года занимаюсь интерфейсами.</p>
+                    <p>Я люблю разговаривать с пользователями, наблюдать, как они пользуются продуктом, и находить места, где они путаются. Умею объяснять свои идеи коллегам и клиентам простым языком, а также хорошо работаю рядом с разработчиками.</p>
+                    <p>Недавно я начала изучать <strong>HTML</strong>, чтобы лучше понимать работу разработчиков и самой собирать простые прототипы страниц.</p>
+                </div>
+            </div>
+
+            <div id="info" class="rounded-xl bg-white p-6 shadow">
+                <h2 class="text-xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-4">Личные данные</h2>
+                <dl class="divide-y divide-slate-200 text-sm">
+                    <div class="flex justify-between gap-4 py-2"><dt class="text-slate-500">Возраст</dt><dd class="font-semibold">26 лет</dd></div>
+                    <div class="flex justify-between gap-4 py-2"><dt class="text-slate-500">Город</dt><dd class="font-semibold">Алматы</dd></div>
+                    <div class="flex justify-between gap-4 py-2"><dt class="text-slate-500">Семейное положение</dt><dd class="font-semibold">не замужем</dd></div>
+                    <div class="flex justify-between gap-4 py-2"><dt class="text-slate-500">Должность</dt><dd class="font-semibold text-right">UX/UI-дизайнер</dd></div>
+                    <div class="flex justify-between gap-4 py-2"><dt class="text-slate-500">Формат работы</dt><dd class="font-semibold text-right">офис, удалённо или гибрид</dd></div>
+                    <div class="flex justify-between gap-4 py-2"><dt class="text-slate-500">Переезд</dt><dd class="font-semibold">рассматриваю</dd></div>
+                </dl>
+            </div>
         </section>
-        <hr>
 
-        <section id="skills">
-            <h2>Профессиональные навыки</h2>
+        <!-- ===== Навыки ===== -->
+        <section id="skills" class="scroll-mt-20">
+            <h2 class="text-2xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-6">Профессиональные навыки</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="rounded-xl bg-white shadow hover:shadow-xl transition overflow-hidden">
+                    <h3 class="bg-rose-600 px-5 py-3 font-bold text-white">Дизайн</h3>
+                    <ul class="list-disc space-y-1 p-5 pl-9 text-sm">
+                        <li>Прототипы и макеты в Figma</li>
+                        <li>Дизайн сайтов и мобильных приложений</li>
+                        <li>Работа с цветом, шрифтами и сеткой</li>
+                        <li>Создание иконок и иллюстраций</li>
+                    </ul>
+                </div>
+                <div class="rounded-xl bg-white shadow hover:shadow-xl transition overflow-hidden">
+                    <h3 class="bg-rose-600 px-5 py-3 font-bold text-white">Исследование пользователей</h3>
+                    <ul class="list-disc space-y-1 p-5 pl-9 text-sm">
+                        <li>Интервью и опросы</li>
+                        <li>Карта пути пользователя (Customer Journey Map)</li>
+                        <li>Юзабилити-тестирование</li>
+                        <li>Анализ конкурентов</li>
+                    </ul>
+                </div>
+                <div class="rounded-xl bg-white shadow hover:shadow-xl transition overflow-hidden">
+                    <h3 class="bg-rose-600 px-5 py-3 font-bold text-white">Технические знания</h3>
+                    <ul class="list-disc space-y-1 p-5 pl-9 text-sm">
+                        <li>Основы HTML: заголовки, списки, таблицы, ссылки, картинки</li>
+                        <li>Понимание, как дизайн превращается в вёрстку</li>
+                        <li>Передача макетов разработчикам</li>
+                    </ul>
+                </div>
+                <div class="rounded-xl bg-white shadow hover:shadow-xl transition overflow-hidden">
+                    <h3 class="bg-rose-600 px-5 py-3 font-bold text-white">Личные качества</h3>
+                    <ul class="list-disc space-y-1 p-5 pl-9 text-sm">
+                        <li>Творческое мышление</li>
+                        <li>Умение слушать и задавать вопросы</li>
+                        <li>Коммуникабельность</li>
+                        <li>Терпение и усидчивость</li>
+                    </ul>
+                </div>
+            </div>
 
-            <h3>Дизайн</h3>
-            <ul>
-                <li>Прототипы и макеты в Figma</li>
-                <li>Дизайн сайтов и мобильных приложений</li>
-                <li>Работа с цветом, шрифтами и сеткой</li>
-                <li>Создание иконок и иллюстраций</li>
-            </ul>
-
-            <h3>Исследование пользователей</h3>
-            <ul>
-                <li>Интервью и опросы</li>
-                <li>Карта пути пользователя (Customer Journey Map)</li>
-                <li>Юзабилити-тестирование</li>
-                <li>Анализ конкурентов</li>
-            </ul>
-
-            <h3>Технические знания</h3>
-            <ul>
-                <li>Основы HTML: заголовки, списки, таблицы, ссылки, картинки</li>
-                <li>Понимание, как дизайн превращается в вёрстку</li>
-                <li>Передача макетов разработчикам</li>
-            </ul>
-
-            <h3>Личные качества</h3>
-            <ul>
-                <li>Творческое мышление</li>
-                <li>Умение слушать и задавать вопросы</li>
-                <li>Коммуникабельность</li>
-                <li>Терпение и усидчивость</li>
-            </ul>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+            <!-- Шкалы навыков -->
+            <div class="mt-6 space-y-4 rounded-xl bg-white p-6 shadow">
+                <h3 class="font-bold">Уровень владения</h3>
+                <div>
+                    <div class="mb-1 flex justify-between text-sm"><span>Figma</span><span>90%</span></div>
+                    <div class="h-2 rounded-full bg-slate-200"><div class="h-2 w-[90%] rounded-full bg-rose-600"></div></div>
+                </div>
+                <div>
+                    <div class="mb-1 flex justify-between text-sm"><span>Исследование пользователей</span><span>80%</span></div>
+                    <div class="h-2 rounded-full bg-slate-200"><div class="h-2 w-4/5 rounded-full bg-rose-600"></div></div>
+                </div>
+                <div>
+                    <div class="mb-1 flex justify-between text-sm"><span>HTML</span><span>40%</span></div>
+                    <div class="h-2 rounded-full bg-slate-200"><div class="h-2 w-2/5 rounded-full bg-rose-600"></div></div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="work">
-            <h2>Опыт работы</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Годы</th>
-                    <th>Компания</th>
-                    <th>Должность</th>
-                </tr>
-                <tr>
-                    <td>2023 – настоящее время</td>
-                    <td>Студия «Дизайн-Сфера»</td>
-                    <td>UX-дизайнер</td>
-                </tr>
-                <tr>
-                    <td>2021 – 2023</td>
-                    <td>ТОО «Макет»</td>
-                    <td>Графический дизайнер</td>
-                </tr>
-            </table>
+        <!-- ===== Опыт работы ===== -->
+        <section id="work" class="scroll-mt-20">
+            <h2 class="text-2xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-6">Опыт работы</h2>
 
-            <h3>Студия «Дизайн-Сфера» — UX-дизайнер</h3>
-            <p><em>Студия создаёт сайты и мобильные приложения для банков и интернет-магазинов.</em></p>
-            <p>Мои обязанности:</p>
-            <ul>
-                <li>изучаю потребности пользователей и составляю схемы страниц;</li>
-                <li>рисую прототипы в Figma и показываю их клиентам;</li>
-                <li>провожу тесты: прошу людей выполнить задание на сайте и наблюдаю;</li>
-                <li>вношу правки по итогам тестов;</li>
-                <li>передаю готовые макеты разработчикам и отвечаю на их вопросы.</li>
-            </ul>
-            <p><strong>Результат:</strong> после обновления дизайна одного интернет-магазина число оформленных заказов выросло на 18%.</p>
+            <div class="overflow-x-auto rounded-xl bg-white shadow mb-6">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-rose-100 text-rose-800">
+                        <tr>
+                            <th class="px-4 py-3">Годы</th>
+                            <th class="px-4 py-3">Компания</th>
+                            <th class="px-4 py-3">Должность</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <tr class="hover:bg-slate-50">
+                            <td class="px-4 py-3 whitespace-nowrap">2023 – настоящее время</td>
+                            <td class="px-4 py-3">Студия «Дизайн-Сфера»</td>
+                            <td class="px-4 py-3">UX-дизайнер</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="px-4 py-3 whitespace-nowrap">2021 – 2023</td>
+                            <td class="px-4 py-3">ТОО «Макет»</td>
+                            <td class="px-4 py-3">Графический дизайнер</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
-            <h3>ТОО «Макет» — Графический дизайнер</h3>
-            <p><em>Рекламное агентство, которое делает афиши, баннеры и фирменный стиль.</em></p>
-            <p>Мои обязанности:</p>
-            <ul>
-                <li>разрабатывала логотипы и фирменные цвета для небольших компаний;</li>
-                <li>готовила баннеры для соцсетей и наружной рекламы;</li>
-                <li>работала с фотографиями и подготавливала макеты к печати.</li>
-            </ul>
-            <p><strong>Результат:</strong> разработала более 40 логотипов и фирменных стилей.</p>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="text-lg font-bold">Студия «Дизайн-Сфера»
+                        <span class="ml-2 rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700 align-middle">сейчас</span>
+                    </h3>
+                    <p class="mb-3 text-sm italic text-slate-500">UX-дизайнер. Студия создаёт сайты и мобильные приложения для банков и интернет-магазинов.</p>
+                    <p class="font-semibold">Мои обязанности:</p>
+                    <ul class="mb-3 list-disc space-y-1 pl-6 text-sm">
+                        <li>изучаю потребности пользователей и составляю схемы страниц;</li>
+                        <li>рисую прототипы в Figma и показываю их клиентам;</li>
+                        <li>провожу тесты: прошу людей выполнить задание на сайте и наблюдаю;</li>
+                        <li>вношу правки по итогам тестов;</li>
+                        <li>передаю готовые макеты разработчикам и отвечаю на их вопросы.</li>
+                    </ul>
+                    <p class="text-sm"><strong>Результат:</strong> после обновления дизайна одного интернет-магазина число оформленных заказов выросло на 18%.</p>
+                </div>
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="text-lg font-bold">ТОО «Макет»</h3>
+                    <p class="mb-3 text-sm italic text-slate-500">Графический дизайнер. Рекламное агентство, которое делает афиши, баннеры и фирменный стиль.</p>
+                    <p class="font-semibold">Мои обязанности:</p>
+                    <ul class="mb-3 list-disc space-y-1 pl-6 text-sm">
+                        <li>разрабатывала логотипы и фирменные цвета для небольших компаний;</li>
+                        <li>готовила баннеры для соцсетей и наружной рекламы;</li>
+                        <li>работала с фотографиями и подготавливала макеты к печати.</li>
+                    </ul>
+                    <p class="text-sm"><strong>Результат:</strong> разработала более 40 логотипов и фирменных стилей.</p>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="education">
-            <h2>Образование</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Годы</th>
-                    <th>Учебное заведение</th>
-                    <th>Специальность</th>
-                </tr>
-                <tr>
-                    <td>2017 – 2021</td>
-                    <td>Вымышленный университет дизайна</td>
-                    <td>Графический дизайн (бакалавр)</td>
-                </tr>
-                <tr>
-                    <td>2015 – 2017</td>
-                    <td>Школа-гимназия № 7, Алматы</td>
-                    <td>Класс с углублённым изучением языков</td>
-                </tr>
-            </table>
-
-            <h3>Дополнительное образование</h3>
-            <ol>
-                <li>Курс «UX-дизайн с нуля», 2021 год</li>
-                <li>Курс «Figma для дизайнеров», 2022 год</li>
-                <li>Курс «Исследование пользователей», 2023 год</li>
-                <li>Курс «Основы HTML», 2026 год (обучение продолжается)</li>
-            </ol>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Образование ===== -->
+        <section id="education" class="scroll-mt-20">
+            <h2 class="text-2xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-6">Образование</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+                <div class="lg:col-span-3 overflow-x-auto rounded-xl bg-white shadow self-start">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-rose-100 text-rose-800">
+                            <tr>
+                                <th class="px-4 py-3">Годы</th>
+                                <th class="px-4 py-3">Учебное заведение</th>
+                                <th class="px-4 py-3">Специальность</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr class="hover:bg-slate-50">
+                                <td class="px-4 py-3 whitespace-nowrap">2017 – 2021</td>
+                                <td class="px-4 py-3">Вымышленный университет дизайна</td>
+                                <td class="px-4 py-3">Графический дизайн (бакалавр)</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="px-4 py-3 whitespace-nowrap">2015 – 2017</td>
+                                <td class="px-4 py-3">Школа-гимназия № 7, Алматы</td>
+                                <td class="px-4 py-3">Класс с углублённым изучением языков</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lg:col-span-2 rounded-xl bg-white p-6 shadow">
+                    <h3 class="mb-3 text-lg font-bold">Дополнительное образование</h3>
+                    <ol class="list-decimal space-y-2 pl-6 text-sm">
+                        <li>Курс «UX-дизайн с нуля», 2021</li>
+                        <li>Курс «Figma для дизайнеров», 2022</li>
+                        <li>Курс «Исследование пользователей», 2023</li>
+                        <li>Курс «Основы HTML», 2026
+                            <span class="ml-1 rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">идёт сейчас</span>
+                        </li>
+                    </ol>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="projects">
-            <h2>Проекты</h2>
-            <ol>
-                <li><strong>Приложение для заказа еды</strong> — полный дизайн: от выбора блюда до оплаты.</li>
-                <li><strong>Сайт для школы танцев</strong> — расписание, цены и онлайн-запись на занятия.</li>
-                <li><strong>Редизайн сайта библиотеки</strong> — упростила поиск книг и личный кабинет читателя.</li>
-                <li><strong>Страница «Мои резюме»</strong> — учебный проект на HTML из нескольких связанных страниц.</li>
-            </ol>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Проекты ===== -->
+        <section id="projects" class="scroll-mt-20">
+            <h2 class="text-2xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-6">Проекты</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="rounded-xl bg-white p-5 shadow hover:-translate-y-1 hover:shadow-xl transition">
+                    <h3 class="font-bold">Приложение для заказа еды</h3>
+                    <p class="my-2 text-sm">Полный дизайн: от выбора блюда до оплаты.</p>
+                    <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">Figma</span>
+                </div>
+                <div class="rounded-xl bg-white p-5 shadow hover:-translate-y-1 hover:shadow-xl transition">
+                    <h3 class="font-bold">Сайт для школы танцев</h3>
+                    <p class="my-2 text-sm">Расписание, цены и онлайн-запись на занятия.</p>
+                    <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">UX</span>
+                </div>
+                <div class="rounded-xl bg-white p-5 shadow hover:-translate-y-1 hover:shadow-xl transition">
+                    <h3 class="font-bold">Редизайн сайта библиотеки</h3>
+                    <p class="my-2 text-sm">Упростила поиск книг и личный кабинет читателя.</p>
+                    <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">UX</span>
+                </div>
+                <div class="rounded-xl bg-white p-5 shadow hover:-translate-y-1 hover:shadow-xl transition">
+                    <h3 class="font-bold">Страница «Мои резюме»</h3>
+                    <p class="my-2 text-sm">Учебный проект из нескольких связанных страниц.</p>
+                    <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">HTML</span>
+                    <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">Tailwind</span>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="awards">
-            <h2>Достижения</h2>
-            <ul>
-                <li>Победитель городского конкурса молодых дизайнеров (2021).</li>
-                <li>Дизайн приложения для заказа еды попал в подборку лучших работ месяца на дизайн-платформе (2024).</li>
-                <li>Провела внутренний мастер-класс по основам Figma для коллег (2024).</li>
-            </ul>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+        <!-- ===== Достижения, языки, хобби ===== -->
+        <section id="more" class="scroll-mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="rounded-xl bg-white p-6 shadow">
+                <h2 class="mb-3 text-lg font-bold text-rose-700">Достижения</h2>
+                <ul class="list-disc space-y-2 pl-5 text-sm">
+                    <li>Победитель городского конкурса молодых дизайнеров (2021).</li>
+                    <li>Дизайн приложения для заказа еды попал в подборку лучших работ месяца на дизайн-платформе (2024).</li>
+                    <li>Провела внутренний мастер-класс по основам Figma для коллег (2024).</li>
+                </ul>
+            </div>
+            <div class="rounded-xl bg-white p-6 shadow">
+                <h2 class="mb-3 text-lg font-bold text-rose-700">Знание языков</h2>
+                <ul class="divide-y divide-slate-200 text-sm">
+                    <li class="flex items-center justify-between py-2">Казахский <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">родной</span></li>
+                    <li class="flex items-center justify-between py-2">Русский <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">свободно</span></li>
+                    <li class="flex items-center justify-between py-2">Английский <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700">B2</span></li>
+                </ul>
+            </div>
+            <div class="rounded-xl bg-white p-6 shadow md:col-span-2 lg:col-span-1">
+                <h2 class="mb-3 text-lg font-bold text-rose-700">Хобби и интересы</h2>
+                <ol class="list-decimal space-y-2 pl-5 text-sm">
+                    <li>Рисование: скетчи карандашом и акварелью</li>
+                    <li>Фотография: снимаю горы и улицы родного города</li>
+                    <li>Путешествия: мечтаю побывать в Японии и Италии</li>
+                    <li>Казахские национальные узоры: изучаю и использую их в иллюстрациях</li>
+                </ol>
+            </div>
         </section>
-        <hr>
 
-        <section id="languages">
-            <h2>Знание языков</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Язык</th>
-                    <th>Уровень</th>
-                </tr>
-                <tr>
-                    <td>Казахский</td>
-                    <td>Родной</td>
-                </tr>
-                <tr>
-                    <td>Русский</td>
-                    <td>Свободно</td>
-                </tr>
-                <tr>
-                    <td>Английский</td>
-                    <td>Выше среднего (B2)</td>
-                </tr>
-            </table>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
-        </section>
-        <hr>
+        <!-- ===== Контакты + форма ===== -->
+        <section class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+            <div id="contacts" class="scroll-mt-20 lg:col-span-2 rounded-xl bg-white p-6 shadow self-start">
+                <h2 class="text-xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-4">Контакты</h2>
+                <ul class="space-y-3 text-sm">
+                    <li>📞 Телефон: <a href="tel:+77000000000" class="font-semibold text-rose-700 hover:underline">+7 700 000-00-00</a></li>
+                    <li>✉️ Email: <a href="mailto:aigerim@example.com" class="font-semibold text-rose-700 hover:underline">aigerim@example.com</a></li>
+                    <li>🎨 Портфолио: <a href="https://www.behance.net" target="_blank" class="font-semibold text-rose-700 hover:underline">behance.net</a></li>
+                    <li>📷 Instagram: <a href="https://www.instagram.com/" target="_blank" class="font-semibold text-rose-700 hover:underline">@aigerim_design</a></li>
+                </ul>
+            </div>
 
-        <section id="hobby">
-            <h2>Хобби и интересы</h2>
-            <ol>
-                <li>Рисование — скетчи карандашом и акварелью.</li>
-                <li>Фотография — снимаю горы и улицы родного города.</li>
-                <li>Путешествия — мечтаю побывать в Японии и Италии.</li>
-                <li>Казахские национальные узоры — изучаю и использую их в иллюстрациях.</li>
-            </ol>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
-        </section>
-        <hr>
-
-        <section id="contacts">
-            <h2>Контакты</h2>
-            <ul>
-                <li>📞 Телефон: <a href="tel:+77000000000" class="contact-link link-font">+7 700 000-00-00</a></li>
-                <li>✉️ Email: <a href="mailto:aigerim@example.com" class="contact-link link-font">aigerim@example.com</a></li>
-                <li>🎨 Портфолио: <a href="https://www.behance.net" target="_blank">behance.net</a></li>
-                <li>📷 Instagram: <a href="https://www.instagram.com/" target="_blank" class="contact-link link-font">@aigerim_design</a></li>
-            </ul>
-            <p><em>Резюме вымышленное и сделано в учебных целях.</em></p>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
-        </section>
-        <hr>
-
-        <section id="contact-form">
-            <h2>Связаться</h2>
-            <p>Напишите сообщение, и Айгерим ответит вам на почту.</p>
-            <form action="mailto:aigerim@example.com" method="post" enctype="text/plain">
-                <p>
-                    <label for="user-name">Ваше имя:</label><br>
-                    <input type="text" id="user-name" name="name" placeholder="Например, Мария" required>
-                </p>
-                <p>
-                    <label for="user-email">Ваш email:</label><br>
-                    <input type="email" id="user-email" name="email" placeholder="maria@example.com" required>
-                </p>
-                <p>
-                    <label for="user-topic">Тема сообщения:</label><br>
-                    <select id="user-topic" name="topic">
-                        <option>Предложение о работе</option>
-                        <option>Вопрос по резюме</option>
-                        <option>Сотрудничество</option>
-                        <option>Другое</option>
-                    </select>
-                </p>
-                <p>
-                    <label for="user-message">Сообщение:</label><br>
-                    <textarea id="user-message" name="message" rows="5" cols="40" placeholder="Напишите ваше сообщение" required></textarea>
-                </p>
-                <button type="submit">Отправить</button>
-            </form>
-            <p class="up"><a href="#top">↑ Наверх</a></p>
+            <div id="contact-form" class="scroll-mt-20 lg:col-span-3 rounded-xl bg-white p-6 shadow">
+                <h2 class="text-xl font-bold text-rose-700 border-b-2 border-rose-200 pb-2 mb-2">Связаться</h2>
+                <p class="mb-4 text-sm text-slate-500">Напишите сообщение, и Айгерим ответит вам на почту.</p>
+                <form action="mailto:aigerim@example.com" method="post" enctype="text/plain" class="space-y-4">
+                    <div>
+                        <label for="user-name" class="mb-1 block text-sm font-semibold">Ваше имя</label>
+                        <input type="text" id="user-name" name="name" placeholder="Например, Мария" required
+                               class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-rose-500 focus:outline-none focus:ring-2 focus:ring-rose-300">
+                    </div>
+                    <div>
+                        <label for="user-email" class="mb-1 block text-sm font-semibold">Ваш email</label>
+                        <input type="email" id="user-email" name="email" placeholder="maria@example.com" required
+                               class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-rose-500 focus:outline-none focus:ring-2 focus:ring-rose-300">
+                    </div>
+                    <div>
+                        <label for="user-topic" class="mb-1 block text-sm font-semibold">Тема сообщения</label>
+                        <select id="user-topic" name="topic"
+                                class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-rose-500 focus:outline-none focus:ring-2 focus:ring-rose-300">
+                            <option>Предложение о работе</option>
+                            <option>Вопрос по резюме</option>
+                            <option>Сотрудничество</option>
+                            <option>Другое</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="user-message" class="mb-1 block text-sm font-semibold">Сообщение</label>
+                        <textarea id="user-message" name="message" rows="4" placeholder="Напишите ваше сообщение" required
+                                  class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-rose-500 focus:outline-none focus:ring-2 focus:ring-rose-300"></textarea>
+                    </div>
+                    <button type="submit"
+                            class="rounded-lg bg-rose-600 px-6 py-2 font-semibold text-white transition hover:bg-rose-700 active:bg-rose-800">
+                        Отправить
+                    </button>
+                </form>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <hr>
-        <a href="index.html">← Вернуться на главную</a>
+    <footer class="bg-slate-900 py-6 text-center text-white">
+        <div class="mx-auto max-w-6xl px-4">
+            <a href="#top" class="mr-2 inline-block rounded-lg border border-white px-4 py-1 text-sm hover:bg-white hover:text-slate-900">↑ Наверх</a>
+            <a href="index.html" class="inline-block rounded-lg border border-white px-4 py-1 text-sm hover:bg-white hover:text-slate-900">← На главную</a>
+            <p class="mt-3 text-xs text-slate-400">Резюме вымышленное и сделано в учебных целях.</p>
+        </div>
     </footer>
+
+    <!-- Кнопка «Наверх» всегда в углу экрана -->
+    <a href="#top"
+       class="fixed bottom-4 right-4 flex h-12 w-12 items-center justify-center rounded-full bg-rose-600 text-xl text-white shadow-lg hover:bg-rose-700">
+        ↑
+    </a>
 
 </body>
 </html>
